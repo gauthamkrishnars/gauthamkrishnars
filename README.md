@@ -1,9 +1,9 @@
 ## Gautham Krishna R S
 
-I am a Computer Science Engineering student at MBCET building a foundation in software engineering and artificial intelligence. Alongside my academic coursework, I run DevCore Studio, where I manage B2B client acquisition and deploy web solutions for local businesses.
+I am a Computer Science Engineering student at SCT building a foundation in software engineering and artificial intelligence. Alongside my academic coursework, I run DevCore Studio, where I manage B2B client acquisition and deploy web solutions for local businesses.
 
 ### Current Focus
-* Pursuing a B.Tech in Computer Science at MBCET (Class of 2030)
+* Pursuing a B.Tech in Computer Science at SCT (Class of 2030)
 * Practicing Data Structures and Algorithms
 * Learning Python and preparing for Data Science coursework
 
