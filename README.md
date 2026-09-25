@@ -3,7 +3,7 @@
 > Computer Science Engineering Student at **Sree Chitra Thirunal College of Engineering (SCT)** & Founder of **DevCore Studio**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-gautham.store-b34a24?style=flat-square&logo=google-chrome&logoColor=white)](https://gautham.store)
-[![DevCore Studio](https://img.shields.io/badge/Studio-DevCore-201f1c?style=flat-square)](https://gautham.store/pricing)
+[![DevCore Studio](https://img.shields.io/badge/Studio-DevCore-201f1c?style=flat-square)](https://devcorestudio.xyz)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gauthamkrishnars-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/gauthamkrishnars)
 [![Email](https://img.shields.io/badge/Email-gauthamkrishnars91@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gauthamkrishnars91@gmail.com)
 
