@@ -10,17 +10,17 @@
 ---
 
 ### About Me
-I am a software engineer and Computer Science student at SCT in Thiruvananthapuram, Kerala, specializing in high-performance web architecture, modern frontend engineering, and AI automation. I run **DevCore Studio**, building bespoke, ultra-fast digital solutions and client acquisition engines for local businesses, luxury homestays, and e-commerce platforms.
+I am a software engineer and Computer Science student at SCT in Thiruvananthapuram, Kerala, specializing in **AI voice agents, custom chatbots, full-stack e-commerce, and high-performance web architecture**. Through **DevCore Studio**, I build 24/7 AI voice receptionists and chatbots for businesses in the US & Canada, alongside custom websites and Next.js + Supabase stores like **Srija Fashion Home** (`srijafashionhome.in`) and **Jumayira International** (`jumayirainternational.com`).
 
 ### Core Focus & Engineering
 - **Live Portfolio & Case Studies:** [gautham.store](https://gautham.store)
-- **Production Client Builds:** [gautham.store/case-studies](https://gautham.store/case-studies)
-- **Web Architecture & Studio Pricing:** [gautham.store/pricing](https://gautham.store/pricing)
+- **Production Client Builds:** [gautham.store/case-studies](https://gautham.store/case-studies) — [Srija Fashion Home](https://srijafashionhome.in), [Jumayira International](https://jumayirainternational.com)
+- **Web & AI Agent Pricing:** [gautham.store/pricing](https://gautham.store/pricing)
 - **Verified Resume & Technical Credentials:** [gautham.store/resume](https://gautham.store/resume)
 - **Education:** B.Tech in Computer Science and Engineering, Sree Chitra Thirunal College of Engineering (SCT)
 
 ### Tech Stack & Skills
-- **Frontend & Core:** HTML5, CSS3, JavaScript (ES6+), TypeScript, Next.js, React, Tailwind CSS
-- **Performance & SEO:** 100/100 Core Web Vitals, Structured Data (JSON-LD), Semantic Search & Generative Engine Optimization (GEO)
-- **Deployment & Edge:** Cloudflare Pages, Vercel Edge, GitHub Actions, Linux
-- **AI & Automation:** LLM integration, Groq API, Edge AI tooling
+- **AI Voice & Chatbots:** 24/7 AI Voice Agents, Custom LLM Chatbots, RAG Pipelines, Groq / OpenAI / Anthropic APIs
+- **Frontend & Full-Stack:** Next.js, React, TypeScript, Supabase (PostgreSQL, Auth, Storage), HTML5, CSS3, JavaScript, Tailwind CSS
+- **Performance & SEO:** Core Web Vitals, Structured Data (JSON-LD), Semantic Search & Generative Engine Optimization (GEO)
+- **Deployment & Edge:** Vercel Edge, Cloudflare Pages & Workers, Netlify, GitHub Actions, Linux
