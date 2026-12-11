@@ -10,7 +10,7 @@
 ---
 
 ### About Me
-I am a software engineer and Computer Science student at SCT in Thiruvananthapuram, Kerala, specializing in **AI voice agents, custom chatbots, full-stack e-commerce, and high-performance web architecture**. Through **DevCore Studio**, I build 24/7 AI voice receptionists and chatbots for businesses in the US & Canada, alongside custom websites and Next.js + Supabase stores like **Srija Fashion Home** (`srijafashionhome.in`) and **Jumayira International** (`jumayirainternational.com`).
+I am a software engineer and Computer Science student at SCT in Thiruvananthapuram, Kerala, building **AI voice agents, custom chatbots, full-stack e-commerce, and high-performance websites**. Through **DevCore Studio**, I build 24/7 AI voice receptionists and chatbots alongside custom websites and Next.js + Supabase stores for businesses in India and worldwide.
 
 ### Core Focus & Engineering
 - **Live Portfolio & Case Studies:** [gautham.store](https://gautham.store)
